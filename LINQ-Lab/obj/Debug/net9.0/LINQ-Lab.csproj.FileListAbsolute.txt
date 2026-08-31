@@ -1,0 +1,14 @@
+E:\ITI .NET\LINQ-Labs\LINQ-Lab\bin\Debug\net9.0\LINQ-Lab.exe
+E:\ITI .NET\LINQ-Labs\LINQ-Lab\bin\Debug\net9.0\LINQ-Lab.deps.json
+E:\ITI .NET\LINQ-Labs\LINQ-Lab\bin\Debug\net9.0\LINQ-Lab.runtimeconfig.json
+E:\ITI .NET\LINQ-Labs\LINQ-Lab\bin\Debug\net9.0\LINQ-Lab.dll
+E:\ITI .NET\LINQ-Labs\LINQ-Lab\bin\Debug\net9.0\LINQ-Lab.pdb
+E:\ITI .NET\LINQ-Labs\LINQ-Lab\obj\Debug\net9.0\LINQ-Lab.GeneratedMSBuildEditorConfig.editorconfig
+E:\ITI .NET\LINQ-Labs\LINQ-Lab\obj\Debug\net9.0\LINQ-Lab.AssemblyInfoInputs.cache
+E:\ITI .NET\LINQ-Labs\LINQ-Lab\obj\Debug\net9.0\LINQ-Lab.AssemblyInfo.cs
+E:\ITI .NET\LINQ-Labs\LINQ-Lab\obj\Debug\net9.0\LINQ-Lab.csproj.CoreCompileInputs.cache
+E:\ITI .NET\LINQ-Labs\LINQ-Lab\obj\Debug\net9.0\LINQ-Lab.dll
+E:\ITI .NET\LINQ-Labs\LINQ-Lab\obj\Debug\net9.0\refint\LINQ-Lab.dll
+E:\ITI .NET\LINQ-Labs\LINQ-Lab\obj\Debug\net9.0\LINQ-Lab.pdb
+E:\ITI .NET\LINQ-Labs\LINQ-Lab\obj\Debug\net9.0\LINQ-Lab.genruntimeconfig.cache
+E:\ITI .NET\LINQ-Labs\LINQ-Lab\obj\Debug\net9.0\ref\LINQ-Lab.dll
